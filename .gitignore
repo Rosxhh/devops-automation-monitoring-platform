@@ -1,0 +1,19 @@
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Monitoring logs
+logs/
+
+# Generated reports
+reports/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# VS Code settings
+.vscode/
